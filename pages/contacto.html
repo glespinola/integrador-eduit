@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/normalize.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Stack+Sans+Notch:wght@200..700&display=swap"
+    rel="stylesheet">
+  <title>Contacto</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__logo">
+      <img src="../assets/img/logo.png" alt="Logo Jugueteria Cosmica" class="header__img">
+    </div>
+    <nav class="header__nav">
+      <form class="header__search">
+        <input type="search" placeholder="Buscar...">
+        <button type="submit">🔍</button>
+      </form>
+      <ul class="header__list">
+        <li class="header__item"><a href="/" class="header__link">Inicio</a></li>
+        <li class="header__item"><a href="./alta.html" class="header__link">Alta</a></li>
+        <li class="header__item"><a href="./nosotros.html" class="header__link">Nosotros</a></li>
+        <li class="header__item"><a href="./contacto.html" class="header__link">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="contact">
+    <form class="contact__form">
+      <div class="contact__title">Contactanos!</div>
+      <label for="name">Nombre:</label>
+      <input type="text" id="name" name="name" required class="contact__input">
+
+      <label for="email">Correo Electrónico:</label>
+      <input type="email" id="email" name="email" required class="contact__input">
+
+      <label for="message">Mensaje:</label>
+      <textarea id="message" name="message" required class="contact__textarea"></textarea>
+
+      <button type="submit" class="contact__button">Enviar</button>
+    </form>
+  </section>
+  <footer>
+    <p class="footer__text">© 2025 Jugueteria Cosmica. Todos los derechos reservados.</p>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,335 @@
+/* Header */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #f9f9f9;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.header__logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  text-decoration: none;
+}
+
+.header__img {
+  height: 120px;
+  width: auto;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.header__search {
+  display: flex;
+  align-items: center;
+}
+
+.header__input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+}
+
+.header__button {
+  padding: 8px 12px;
+  border: none;
+  background-color: #333;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.header__list {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.header__link {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+
+.header__link:hover {
+  color: #007BFF;
+}
+
+/* End Header */
+/* Main */
+main {
+  padding: 20px;
+}
+
+.main__hero {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.main__title {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.main__subtitle {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.main__button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  background-color: #007BFF;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+
+  &:hover {
+    background-color: #0056b3;
+  }
+}
+
+.main__products-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.main__products-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.main__product-img-container {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main__product-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+}
+
+.main__product-card {
+  background-color: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  width: 350px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.main__product-name {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.main__product-description {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.main__product-price {
+  font-size: 16px;
+  color: #007BFF;
+  margin-bottom: 10px;
+}
+
+.main__product-button {
+  padding: 8px 16px;
+  border: none;
+  background-color: #28a745;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+
+  &:hover {
+    background-color: #218838;
+  }
+}
+
+/* End Main */
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+
+
+  p {
+
+    color: #666;
+  }
+}
+
+/* End Footer */
+
+
+/* Contact */
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 0;
+}
+
+.contact__form {
+  position: relative;
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  gap: 10px;
+  width: 400px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 30px 30px -30px rgba(27, 26, 26, 0.315);
+
+}
+
+.contact__title {
+  color: royalblue;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: -1px;
+  line-height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact__input {
+  outline: 0;
+  border: 1px solid rgb(219, 213, 213);
+  border-radius: 8px;
+  padding: 8px 4px;
+  width: 100%;
+  height: 20px;
+}
+
+.contact__textarea {
+  border-radius: 8px;
+  height: 100px;
+  padding: 8px 4px;
+  width: 100%;
+  outline: 0;
+  border: 1px solid rgb(219, 213, 213)
+}
+
+.contact__button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background-color: royalblue;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: deepskyblue;
+  }
+}
+
+/* End Contact */
+
+/* Nosotros */
+.section__sobre-nosotros {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.section__img--nosotros {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.section__title {
+  font-size: 32px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.section__paragraph {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #666;
+  text-align: justify;
+}
+
+/* End Nosotros */
+/* Alta de Productos */
+
+.container__alta {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.form__alta {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form__input,
+.form__textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  outline: none;
+}
+
+.form__button {
+  padding: 12px;
+  border: none;
+  background-color: #28a745;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+
+  &:hover {
+    background-color: #218838;
+  }
+}
